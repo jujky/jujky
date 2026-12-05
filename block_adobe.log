@@ -1,0 +1,54 @@
+2026-12-05 12:08:37,572 ERROR 写入防火墙规则需要管理员权限；可用 --audit 先预览
+2026-12-05 12:09:50,162 INFO 发现 Adobe 签名 exe: 0
+2026-12-05 12:09:50,163 INFO 白名单排除: 0，待阻止: 0
+2026-12-05 12:09:52,595 INFO 现有规则: 0，计划新增: 0，计划删除: 0
+2026-12-05 12:09:53,562 INFO 应用结果: ADD_OK=0 ADD_FAIL=0 DEL_OK=0 DEL_FAIL=0
+2026-12-05 12:19:54,721 ERROR 运行失败: 发现脚本失败: 
+Traceback (most recent call last):
+  File "C:\Users\d\Desktop\python\block_adobe.py", line 308, in main
+    discovered = discover()
+  File "C:\Users\d\Desktop\python\block_adobe.py", line 190, in discover
+    raise RuntimeError(f"发现脚本失败: {err.strip() or out.strip()}")
+RuntimeError: 发现脚本失败: 
+2026-12-05 12:24:26,003 INFO 发现 Adobe 签名 exe: 0
+2026-12-05 12:24:26,004 INFO 白名单排除: 0，待阻止: 0
+2026-12-05 12:24:27,977 INFO 现有规则: 0，计划新增: 0，计划删除: 0
+2026-12-05 12:24:29,007 INFO 应用结果: ADD_OK=0 ADD_FAIL=0 DEL_OK=0 DEL_FAIL=0
+2026-12-05 12:25:04,646 INFO 发现 Adobe 签名 exe: 0
+2026-12-05 12:25:04,646 INFO 白名单排除: 0，待阻止: 0
+2026-12-05 12:25:06,365 ERROR 运行失败: 查询规则失败: 
+Traceback (most recent call last):
+  File "C:\Users\d\Desktop\python\block_adobe.py", line 320, in main
+    actual = query_rules()
+  File "C:\Users\d\Desktop\python\block_adobe.py", line 198, in query_rules
+    raise RuntimeError(f"查询规则失败: {err.strip() or out.strip()}")
+RuntimeError: 查询规则失败: 
+2026-12-05 12:27:27,699 INFO 发现 Adobe 签名 exe: 0
+2026-12-05 12:27:27,699 INFO 白名单排除: 0，待阻止: 0
+2026-12-05 12:27:29,656 INFO 现有规则: 0，计划新增: 0，计划删除: 0
+2026-12-05 12:27:30,668 INFO 应用结果: ADD_OK=0 ADD_FAIL=0 DEL_OK=0 DEL_FAIL=0
+2026-12-05 12:33:59,702 ERROR 写入防火墙规则需要管理员权限；可用 --audit 先预览
+2026-12-05 12:47:33,356 INFO 发现 Adobe 签名 exe: 0
+2026-12-05 12:47:33,356 INFO 白名单排除: 0，待阻止: 0
+2026-12-05 12:47:35,852 INFO 现有规则: 0，计划新增: 0，计划删除: 0
+2026-12-05 12:47:36,959 INFO 应用结果: ADD_OK=0 ADD_FAIL=0 DEL_OK=0 DEL_FAIL=0
+2026-12-05 13:07:34,624 INFO 发现 Adobe 签名 exe: 0
+2026-12-05 13:07:34,625 INFO 白名单排除: 0，待阻止: 0
+2026-12-05 13:07:35,591 INFO 现有规则: 0，计划新增: 0，计划删除: 0
+2026-12-05 13:07:35,825 INFO 应用结果: ADD_OK=0 ADD_FAIL=0 DEL_OK=0 DEL_FAIL=0
+2026-12-05 13:27:33,025 INFO 发现 Adobe 签名 exe: 0
+2026-12-05 13:27:33,025 INFO 白名单排除: 0，待阻止: 0
+2026-12-05 13:27:33,954 INFO 现有规则: 0，计划新增: 0，计划删除: 0
+2026-12-05 13:27:34,231 INFO 应用结果: ADD_OK=0 ADD_FAIL=0 DEL_OK=0 DEL_FAIL=0
+2026-12-05 13:47:32,867 INFO 发现 Adobe 签名 exe: 0
+2026-12-05 13:47:32,867 INFO 白名单排除: 0，待阻止: 0
+2026-12-05 13:47:33,778 INFO 现有规则: 0，计划新增: 0，计划删除: 0
+2026-12-05 13:47:34,023 INFO 应用结果: ADD_OK=0 ADD_FAIL=0 DEL_OK=0 DEL_FAIL=0
+2026-12-05 14:07:32,808 INFO 发现 Adobe 签名 exe: 0
+2026-12-05 14:07:32,808 INFO 白名单排除: 0，待阻止: 0
+2026-12-05 14:07:33,745 INFO 现有规则: 0，计划新增: 0，计划删除: 0
+2026-12-05 14:07:33,976 INFO 应用结果: ADD_OK=0 ADD_FAIL=0 DEL_OK=0 DEL_FAIL=0
+2026-12-05 14:27:32,958 INFO 发现 Adobe 签名 exe: 0
+2026-12-05 14:27:32,959 INFO 白名单排除: 0，待阻止: 0
+2026-12-05 14:27:33,850 INFO 现有规则: 0，计划新增: 0，计划删除: 0
+2026-12-05 14:27:34,084 INFO 应用结果: ADD_OK=0 ADD_FAIL=0 DEL_OK=0 DEL_FAIL=0
